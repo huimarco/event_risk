@@ -1,0 +1,455 @@
+{
+  "description": "Initial real-market research sampling manifest, 2026-11-26. Selection only; contains no trade labels or entity assertions.",
+  "markets": [
+    {
+      "venue": "polymarket",
+      "market_id": "7049681",
+      "event_id": "1390164",
+      "title": "Jensen Huang rejoins NVIDIA before divorce?",
+      "condition_id": "0xcad87b170f70c41cc2e0bd72adde0c2030b83cef040f0170bf5434fdb80a6453",
+      "assets_json": "[\"68375295689074222013823531653455240055781525986608937382403784098463354832283\", \"10083505775745663699084409419640820795368967124289656044874269888802114791814\"]",
+      "close_ts": 1830315540,
+      "priority": 0
+    },
+    {
+      "venue": "polymarket",
+      "market_id": "6908168",
+      "event_id": "1343940",
+      "title": "Jensen Huang announced resignation or removal by March 31, 2027?",
+      "condition_id": "0x3f1eec161a0b6185cfa74ece375a8dc54f110efade9d20aae37d2f30e34f1c4a",
+      "assets_json": "[\"100278231962158337724188597566198213884937924624961197401373231087395366834239\", \"51437759746797645788192117548861270225307707579273634290462152148226607751043\"]",
+      "close_ts": 1806551940,
+      "priority": 0
+    },
+    {
+      "venue": "polymarket",
+      "market_id": "7134602",
+      "event_id": "1413774",
+      "title": "Will Jensen Huang be named NVIDIA's next CEO and Nvidia's market cap be below $4T at the end of 2026?",
+      "condition_id": "0xd2e5e252e3a5c17a15e6cd6ab2bbfc96842d84b64bf05008bafd86923ceb77a3",
+      "assets_json": "[\"16069940448175454764817069468923209492903635334333967221479684584603932427400\", \"100363174057644928076036820947196620364001921401245162635576506015272716367140\"]",
+      "close_ts": 1798779540,
+      "priority": 0
+    },
+    {
+      "venue": "polymarket",
+      "market_id": "6976743",
+      "event_id": "1367610",
+      "title": "Will Jensen Huang's resignation or removal be announced and Nvidia's market cap be above $4T at the end of 2026?",
+      "condition_id": "0x11bad52f5e19a74527cb8f5eee3e381a21fffd190f4fcf78a4aebc147e6a83ff",
+      "assets_json": "[\"23238002151482355283836133352526069452052493023158052380740368446219246935403\", \"64180950134686923890744456371774322707429285950973721795891319891257182624510\"]",
+      "close_ts": 1798779540,
+      "priority": 0
+    },
+    {
+      "venue": "polymarket",
+      "market_id": "6998285",
+      "event_id": "1374448",
+      "title": "Will Jensen Huang rejoin NVIDIA by December 31, 2026?",
+      "condition_id": "0x27748e74503ff93d998d1e857980c43eca77c38efd61f642dd43d41a18525250",
+      "assets_json": "[\"4872670756822880674944283038882529075210700927252109488954070437890542145542\", \"99515425688162145433015537697061766068227910832727697250207811996495663573106\"]",
+      "close_ts": 1798779540,
+      "priority": 0
+    },
+    {
+      "venue": "polymarket",
+      "market_id": "6977100",
+      "event_id": "1367782",
+      "title": "Jensen Huang announced resignation or removal from NVIDIA board by November 30, 2026?",
+      "condition_id": "0xeb40fc717bf28516a10c79b255936f16148de5108700313e872a6699408e8be5",
+      "assets_json": "[\"81881362606408064872014320210552444683640238152192879264961762882612462078028\", \"60858776441406034283846832374097124576584616485653323591131895762074943192602\"]",
+      "close_ts": 1796101140,
+      "priority": 0
+    },
+    {
+      "venue": "polymarket",
+      "market_id": "7152197",
+      "event_id": "1418687",
+      "title": "Will Trump call for Jensen Huang's return as NVIDIA CEO by November 30?",
+      "condition_id": "0x4dac847de8feb68414c46201d0fd23794d7c69b0b38c851ce4a842d583a79183",
+      "assets_json": "[\"35034515552202203412167716603697662769750925870033230486338067567683387741412\", \"34692720057737367464740781370389913838702117292685801507905843098519115819\"]",
+      "close_ts": 1796101140,
+      "priority": 0
+    },
+    {
+      "venue": "polymarket",
+      "market_id": "4824687",
+      "event_id": "1061358",
+      "title": "Will Jensen Huang attend the White House state dinner for Xi Jinping?",
+      "condition_id": "0x6da41cf6a626407e25f750d9ba309dc89fdb5ed7e632aee64efdbcf26afe03b3",
+      "assets_json": "[\"41342497375312490587823100978420501112069151732238445134882276874174419929379\", \"101126603575982177632734749716886388539394728479095115211608985059839213274332\"]",
+      "close_ts": 1791431940,
+      "priority": 0
+    },
+    {
+      "venue": "polymarket",
+      "market_id": "6989499",
+      "event_id": "1372332",
+      "title": "Will NVIDIA's next CEO be an external candidate?",
+      "condition_id": "0xe3b355031aa6da2a66ae21d1cc05b27a3223f051b71a25739380a5180ac90646",
+      "assets_json": "[\"104262791208724846341018108878000442129569199516927989222403452465430866378436\", \"48458460813991665346624196037163101538682850612889276964960807695652253465903\"]",
+      "close_ts": 1861937940,
+      "priority": 2
+    },
+    {
+      "venue": "polymarket",
+      "market_id": "6919893",
+      "event_id": "1353337",
+      "title": "Will Candidate AS be the next CEO of NVIDIA?",
+      "condition_id": "0xf51ca19e7571d74f91e150d593a63d9607ee35087ccac79504228754442d72f7",
+      "assets_json": "[\"18269780822281259760462608748713624094543808095360559233741202216163543330575\", \"112453421692391888724663071786639715918351619764118133508477225538629021630971\"]",
+      "close_ts": 1861937940,
+      "priority": 2
+    },
+    {
+      "venue": "polymarket",
+      "market_id": "2683530",
+      "event_id": "633938",
+      "title": "Will Candidate D be the next CEO of JPMorgan Chase?",
+      "condition_id": "0x6071beb2770ee4068a70ac36a06fcf48bd74dfeec94b1db8b30eb7d6842aa5e2",
+      "assets_json": "[\"73014851212023528115321375756709330411009104034132255825464118031609611774008\", \"115069198168510022316097672970125227525913420164034056694828672454372212111001\"]",
+      "close_ts": 1861919940,
+      "priority": 2
+    },
+    {
+      "venue": "polymarket",
+      "market_id": "7029347",
+      "event_id": "1383709",
+      "title": "Will Strait of Hormuz traffic return to normal in December 2027?",
+      "condition_id": "0x2a56e40389d4241833103cc34bcb8f319d6d89e72e5c022b4069eb19618eb799",
+      "assets_json": "[\"61168806759222191788326685317484062495290762417726204704338265999796995585635\", \"66417299215487911496002775878430677531430135551502038574285875980721891831428\"]",
+      "close_ts": 1830315540,
+      "priority": 2
+    },
+    {
+      "venue": "polymarket",
+      "market_id": "7029327",
+      "event_id": "1383700",
+      "title": "Strait of Hormuz traffic returns to normal by December 31, 2027?",
+      "condition_id": "0xf3c74f0285cab8b43223ee47cedaf2fd5261c3b46e0bc925064353dc3d83dffb",
+      "assets_json": "[\"80250270975714597608597638532768861797159028694003271886305392431898483909636\", \"77315048343266456705475504505428756406272247464169781898248464535016530354077\"]",
+      "close_ts": 1830315540,
+      "priority": 2
+    },
+    {
+      "venue": "polymarket",
+      "market_id": "7179781",
+      "event_id": "1427067",
+      "title": "Lisa Su announced resignation or removal by March 31, 2027?",
+      "condition_id": "0xb84c6145a78a3e40dc9ade1837e823b93cd1cc8556e2cfb5a21d02aeae15f2f8",
+      "assets_json": "[\"87893055206653327789412656392433163506657847885135375721629796163222305338333\", \"61180040307004394812143438119379456012899903853426387339106207015618110888648\"]",
+      "close_ts": 1806551940,
+      "priority": 2
+    },
+    {
+      "venue": "polymarket",
+      "market_id": "2849423",
+      "event_id": "681406",
+      "title": "Will Strait of Hormuz traffic return to normal in December?",
+      "condition_id": "0x38cadb1720be96fd7fc942ebfbfdbb892464bc27ecd6e280d3a315a2e1892263",
+      "assets_json": "[\"10785008694754216555481618869335125623926803021625498583476628189117803595088\", \"67195436741524645658281305805764372654429922578574371658265901008745116070994\"]",
+      "close_ts": 1801457940,
+      "priority": 2
+    },
+    {
+      "venue": "polymarket",
+      "market_id": "2176270",
+      "event_id": "455875",
+      "title": "Strait of Hormuz traffic returns to normal by December 31?",
+      "condition_id": "0x5c79dfde05559b79a9cb9f7c4187e4d49632dd042572ae676952f812732591cc",
+      "assets_json": "[\"83783489454659420807679723574840032660002326710045123865554753994450797728825\", \"48727431314333088243693016929623363710488980152833544156961659445129455301311\"]",
+      "close_ts": 1798779540,
+      "priority": 2
+    },
+    {
+      "venue": "polymarket",
+      "market_id": "6993355",
+      "event_id": "1373408",
+      "title": "Another NVIDIA board member announced resignation or removal by December 31, 2026?",
+      "condition_id": "0xa8b732aed245b5f309189d4b7f2b0bb79ca956cd8c8442d023b3ecad7c3d893e",
+      "assets_json": "[\"77165486816808210407868184148448497045243228812674122077789163462500526818934\", \"41025693412418842336976318986270380498301832208410456418768273081483297542680\"]",
+      "close_ts": 1798779540,
+      "priority": 2
+    },
+    {
+      "venue": "polymarket",
+      "market_id": "6343891",
+      "event_id": "1272185",
+      "title": "Will Flávio Bolsonaro return to Brazil by December 31, 2026?",
+      "condition_id": "0x3e0aeb80a2d9e8da5f9d073b3f85c9401fac4a11fef1cd5f9e02f9a8ce46c38b",
+      "assets_json": "[\"87669947425292465783487560594901517210998258484904435766275645793140459239876\", \"99171938385699636552617726692650945555711179104149676939592664723073621524758\"]",
+      "close_ts": 1798779540,
+      "priority": 2
+    },
+    {
+      "venue": "polymarket",
+      "market_id": "3501951",
+      "event_id": "830254",
+      "title": "Strait of Hormuz traffic returns to normal by November 30?",
+      "condition_id": "0xd64b917e1f7cdf1ad3f51326cf8985ce80e140291d2eaf2bf62821ef02231550",
+      "assets_json": "[\"18077313030201522388676673488157544588986077823815688276055531102255531898625\", \"106375876055695859045413141458606643340242853794519126089005356920987236120368\"]",
+      "close_ts": 1796101140,
+      "priority": 2
+    },
+    {
+      "venue": "polymarket",
+      "market_id": "5636543",
+      "event_id": "1179687",
+      "title": "Russia reinstates diesel export ban by October 31?",
+      "condition_id": "0xa740467ea8e627bbc242972eb9e512c2e72f121132aa893ea1d664612d9cbd02",
+      "assets_json": "[\"113821058888262246631053928399819727023651567402234757392424777861933999700250\", \"34642357371575292595042466358822195979910965364538257669187715452212716933640\"]",
+      "close_ts": 1793505540,
+      "priority": 2
+    },
+    {
+      "venue": "polymarket",
+      "market_id": "3501950",
+      "event_id": "830253",
+      "title": "Strait of Hormuz traffic returns to normal by October 31?",
+      "condition_id": "0x405b56fc75f56d7635a94df9836d6cb6f9b9571d1fd33eb165c1e59d1d11801f",
+      "assets_json": "[\"65318042793305154928481822061228422214615698483328483747495637152414701080541\", \"112428165813371561912833460698436648539922320261306010177252036814838759682453\"]",
+      "close_ts": 1793505540,
+      "priority": 2
+    },
+    {
+      "venue": "polymarket",
+      "market_id": "2774057",
+      "event_id": "660109",
+      "title": "Strait of Hormuz traffic returns to normal by September 30?",
+      "condition_id": "0xa08a5ce99e14ce0b22767af6f16c08a2ab012249444c20887193a9a3e98e11fc",
+      "assets_json": "[\"23545193122217391289335133742859160842475987880562465754342378273033942179195\", \"111344475342969784116702975577723982549674037196345086059563486202499238579830\"]",
+      "close_ts": 1790827140,
+      "priority": 2
+    },
+    {
+      "venue": "polymarket",
+      "market_id": "3501952",
+      "event_id": "830255",
+      "title": "Strait of Hormuz traffic returns to normal by September 15?",
+      "condition_id": "0xaad2727a01e09fd1b0d84e286a63a94998efe35fce83a65a3c58dfa9b54dff33",
+      "assets_json": "[\"792896940617101609095080343806493099086366718518381398857436002509498065050\", \"12575482562400058575569240787286833787405115816233407902290732716716915814118\"]",
+      "close_ts": 1789531140,
+      "priority": 2
+    },
+    {
+      "venue": "polymarket",
+      "market_id": "2774056",
+      "event_id": "660108",
+      "title": "Strait of Hormuz traffic returns to normal by August 31?",
+      "condition_id": "0x60c2c085ee8c16bc8f2419739a94971d4c9d00f637ead10fc0f540afa1be64e8",
+      "assets_json": "[\"105426373826369935595603860663411604941599130211176020843036778867927711117332\", \"90869494087977018607792751230236923002303032923064138180950209430688758061828\"]",
+      "close_ts": 1788235140,
+      "priority": 2
+    },
+    {
+      "venue": "polymarket",
+      "market_id": "4599756",
+      "event_id": "1030146",
+      "title": "Will Person P be the next Chancellor of Germany?",
+      "condition_id": "0x219bfb19dbd77f54becefc47c3fb3dae16b852a8fda2503a001b42c4817fae23",
+      "assets_json": "[\"102465731508032406577614932499305072207631192537882877956293381462826629779169\", \"111357405146778995883682686253169164613474662801695363186899143367739028840798\"]",
+      "close_ts": 1893473940,
+      "priority": 2
+    },
+    {
+      "venue": "polymarket",
+      "market_id": "6280846",
+      "event_id": "1262622",
+      "title": "Will Manuel Rosales win the next Venezuelan presidential election?",
+      "condition_id": "0x5418dc1ad8c23d8ecd6877b93509d5b281f359b8ffc7e93eb4f38b321da0748d",
+      "assets_json": "[\"61588687281899372303570486367116801537553084057073811586998844949053152825623\", \"81445469375359340256942786979496927798495674584262909581890564227098237348156\"]",
+      "close_ts": 1893473940,
+      "priority": 2
+    },
+    {
+      "venue": "polymarket",
+      "market_id": "4642725",
+      "event_id": "1039052",
+      "title": "Canada admitted to the EU before 2029?",
+      "condition_id": "0xc43c487347ace6ed9bfdf20389c578db081856539b5f7221f5f3e581c9d612b5",
+      "assets_json": "[\"92551604312813419602643793801810494809944046980098235191822213003556025058262\", \"30245566141655699390447821776710016488680460741001812396872577772405248350940\"]",
+      "close_ts": 1861937940,
+      "priority": 2
+    },
+    {
+      "venue": "polymarket",
+      "market_id": "5179197",
+      "event_id": "1103681",
+      "title": "Will Ohio enact a data center moratorium by December 31, 2028?",
+      "condition_id": "0xece369f57cb0e48d28c1b7039f7e237599320959cebfada031269af596239afe",
+      "assets_json": "[\"39996674685022842460522775796812339348249824042986424162665820439202098916311\", \"37452532610921366874794414429409542819624659008710750419788485101554745300853\"]",
+      "close_ts": 1861937940,
+      "priority": 2
+    },
+    {
+      "venue": "polymarket",
+      "market_id": "2045134",
+      "event_id": "403557",
+      "title": "Will Person AO be the next Prime Minister of Italy?",
+      "condition_id": "0xe21b8c3a83713ef3f2ef4278ea06c60cd92420845e240dd26a65e41b49ae0f4e",
+      "assets_json": "[\"6043759256395424877499612861706904707308262322512835851298822878691226509410\", \"12278763929970493171060439675960514931397329099432215610141568678389497163562\"]",
+      "close_ts": 1861833600,
+      "priority": 2
+    },
+    {
+      "venue": "polymarket",
+      "market_id": "561235",
+      "event_id": "31552",
+      "title": "Will Wes Moore win the 2028 US Presidential Election?",
+      "condition_id": "0xe29b33ef5bf351c8a22bfd79f8b58e62649d54ceee6f9735387cef79f52fecae",
+      "assets_json": "[\"35272507273162958827997790327967872292415567859334925862043618606081750011897\", \"374661216370333715221919731169956915917040066803205972387948453758235235593\"]",
+      "close_ts": 1857272340,
+      "priority": 2
+    },
+    {
+      "venue": "polymarket",
+      "market_id": "562084",
+      "event_id": "31875",
+      "title": "Will Person CK win the 2028 Republican presidential nomination?",
+      "condition_id": "0xc1f42001d30c3c7fa39f2d245d3aa393c5de54306bc09c95ec19a37a4628d26a",
+      "assets_json": "[\"13193542922114131804131721420569356801730543477024533551020828470286469747042\", \"23896600642890062247650134954678656399022185207936513822943573532369087954336\"]",
+      "close_ts": 1857168000,
+      "priority": 2
+    },
+    {
+      "venue": "polymarket",
+      "market_id": "559770",
+      "event_id": "30829",
+      "title": "Will Person CK win the 2028 Democratic presidential nomination?",
+      "condition_id": "0x637243c837746cd235ff17224ad0128b88cd4e3164f5e8624c2688ad8c443bf3",
+      "assets_json": "[\"18873140791341371010506086632052766684845497541116421802986606305027066599412\", \"44813279707238071443635916957878995528828504933513101940921619527831406380486\"]",
+      "close_ts": 1857168000,
+      "priority": 2
+    },
+    {
+      "venue": "polymarket",
+      "market_id": "2494669",
+      "event_id": "580723",
+      "title": "Will Larissa Waters be Prime Minister of Australia after the next election?",
+      "condition_id": "0x7748ec970541401e0a3cfdda1bc0ed7054eb3af7c2ac5521396788645e5b3d50",
+      "assets_json": "[\"20212518181894746634000441740938911737434055304056181492971256196378790873188\", \"28206064474991910859793909492765620449889888675376544170454297072007101679925\"]",
+      "close_ts": 1853380740,
+      "priority": 2
+    },
+    {
+      "venue": "polymarket",
+      "market_id": "2773996",
+      "event_id": "660100",
+      "title": "Will Denis Zvizdić be the next Chairman of the Council of Ministers of Bosnia and Herzegovina?",
+      "condition_id": "0xea8727f4a939c13ea9d5f00c725e0c4da261d17483122cba8d1829f16e3b116c",
+      "assets_json": "[\"93655876914451294605148847341537509826891707309597666071614258698338180847455\", \"104156560782632271467758062219337278134248923280197726263113962552061399384886\"]",
+      "close_ts": 1848715140,
+      "priority": 2
+    },
+    {
+      "venue": "polymarket",
+      "market_id": "6935358",
+      "event_id": "1357608",
+      "title": "EU adopts Chinese telecom gear phase-out law by June 30, 2028?",
+      "condition_id": "0x7bbdcba37c7b3775ea54935375d83cc712889c4b49a419b59cc260c3fb718ae0",
+      "assets_json": "[\"68877467413998807747045381279420589556272601810405084435149683858088607248535\", \"22116062354828823611863420761727286298180990434114857972406976270990292883153\"]",
+      "close_ts": 1846036740,
+      "priority": 2
+    },
+    {
+      "venue": "polymarket",
+      "market_id": "5087384",
+      "event_id": "1098980",
+      "title": "Mortgage delinquency rate exceeds 3% by end of Q4 2027?",
+      "condition_id": "0x02ab4f7fa61a0788e0c9c25c7f2024aa3833f8e5a0d731a596d08dfaaa3ec8e2",
+      "assets_json": "[\"56904869085763326397061451478606384304338634495169650873873648406062547686711\", \"67125797426398847435340293464461709552786600930608014666341737355104333158613\"]",
+      "close_ts": 1838174340,
+      "priority": 2
+    },
+    {
+      "venue": "polymarket",
+      "market_id": "6556937",
+      "event_id": "1298139",
+      "title": "Will the Democrats sweep the House and Senate and the US-Iran ceasefire not hold through 2027?",
+      "condition_id": "0xb179e18098d68f3b2b1f81c5cfb1220fb4ccdd4fc25efe3b959bb79420761644",
+      "assets_json": "[\"79524842709003976398804148333230188763881690837658552379954562657940545288834\", \"99580766453220855512241753200823503441328541038042068262536934625298271323131\"]",
+      "close_ts": 1830315540,
+      "priority": 2
+    },
+    {
+      "venue": "polymarket",
+      "market_id": "6658140",
+      "event_id": "131563",
+      "title": "Ukraine peace referendum passed by December 31, 2027?",
+      "condition_id": "0x0577cb1b90756a942ba0c1dd143f757d6f49b47a351ff3d873dd9c99a7156390",
+      "assets_json": "[\"5214481006939712866080698686379524973068054559946101281383092646330689181398\", \"70673268791724862433607194978474764098081195204116570645638793532335899042233\"]",
+      "close_ts": 1830315540,
+      "priority": 2
+    },
+    {
+      "venue": "polymarket",
+      "market_id": "4662693",
+      "event_id": "1040303",
+      "title": "Will Anthropic announce bankruptcy by December 31, 2027?",
+      "condition_id": "0xce9b2f9403eb423f7720f1b822c3f3577e27333f89022d7e79c541ab461ff237",
+      "assets_json": "[\"17089873339510493583130721327117290536779565918479254716887985637191946608224\", \"93402326069962368243139960939808072739986458145810965665716459635062509619741\"]",
+      "close_ts": 1830315540,
+      "priority": 2
+    },
+    {
+      "venue": "polymarket",
+      "market_id": "3887676",
+      "event_id": "912410",
+      "title": "Anthropic IPO closing market cap above $1.5T?",
+      "condition_id": "0xde3642bec9ef6641e637e59825f01b54fa6d287afacef85909ffd62927013958",
+      "assets_json": "[\"52511106538309758320785822679064512584902994979393627814320253612101718719917\", \"113521758721259705104058839974931833349649256023861837466411013920354647098091\"]",
+      "close_ts": 1830315540,
+      "priority": 2
+    },
+    {
+      "venue": "polymarket",
+      "market_id": "5203096",
+      "event_id": "1045598",
+      "title": "Russia military action against an EU country by December 31, 2027?",
+      "condition_id": "0xef36219a5c150ad7b0bf37607bf3833e16e88efa42f2c3da63742cbf1a65eaf4",
+      "assets_json": "[\"106179831167416052348373382269250029366852952347270922562142941016705052318289\", \"83385694424418874686773850273328440540643161280346835773200687457171425569637\"]",
+      "close_ts": 1830315540,
+      "priority": 2
+    },
+    {
+      "venue": "polymarket",
+      "market_id": "6267652",
+      "event_id": "1262034",
+      "title": "Will Anthropic raise less than $65B in its IPO?",
+      "condition_id": "0xe2234c1d750873a4a11870c0c3d4a366ad5e39ed286067b73377589bd825f862",
+      "assets_json": "[\"35845025643057877484587760687471873461956317001449791128357385840413367284254\", \"51650986167722373121889637200784560053183950978572241244051894839286358847113\"]",
+      "close_ts": 1830315540,
+      "priority": 2
+    },
+    {
+      "venue": "polymarket",
+      "market_id": "2412751",
+      "event_id": "548858",
+      "title": "Will Anthropic's market cap be between $2.75T and $3.0T at market close on IPO day?",
+      "condition_id": "0x8344e39c752c8d5984f45e3b8e079bb11c239214600eeb1fef0b51b344e99ba2",
+      "assets_json": "[\"53902677158633419509963663796122055298463627296341662559063577118402724284624\", \"23723040119043613316350207038963484270718285390687553343089993990575495342590\"]",
+      "close_ts": 1830315540,
+      "priority": 2
+    },
+    {
+      "venue": "polymarket",
+      "market_id": "3721435",
+      "event_id": "875723",
+      "title": "Will Anthropic's initial public offering occur in August 2027 (ET)?",
+      "condition_id": "0x6729d4fdff9fc606188f11d5fcd4993081772cc7791fcd10b109d37fb59fe590",
+      "assets_json": "[\"62880744845723956386841683513026668511965198055046531210403996203576596243608\", \"71329812581644218765046432143395140315523720072962059894318169576379504788040\"]",
+      "close_ts": 1830315540,
+      "priority": 2
+    },
+    {
+      "venue": "polymarket",
+      "market_id": "2110748",
+      "event_id": "428957",
+      "title": "Will Anthropic’s market cap be less than 0.6T at market close on IPO day by December 31 2027?",
+      "condition_id": "0xdc8f045babfcacd35d70d9a27ae9b9c621477bf720159a7816560a34e84f2c1f",
+      "assets_json": "[\"59136416121372202754555635519983517262952783214906669219194619105630890885102\", \"87503647247411522658160498670810386609419097433868505336897042225773570295041\"]",
+      "close_ts": 1830315540,
+      "priority": 2
+    }
+  ]
+}
